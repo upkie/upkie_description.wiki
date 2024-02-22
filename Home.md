@@ -7,3 +7,4 @@ Welcome to the documentation of the Upkie URDF description.
 ## Frames
 
 * [[Anchor frames]]
+* [[IMU frame]]

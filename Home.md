@@ -2,10 +2,6 @@
 
 Welcome to the documentation of the Upkie URDF description.
 
-* [[Joint limits]]
 * [[Model conventions]]
-
-## Frames
-
 * [[Anchor frames]]
 * [[IMU frame]]

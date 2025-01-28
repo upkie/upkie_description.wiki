@@ -1,2 +1,1 @@
-* [[Anchor frames]]
-* [[IMU frame]]
+This wiki has moved to https://upkie.github.io/upkie/

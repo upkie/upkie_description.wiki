@@ -2,6 +2,5 @@
 
 Welcome to the documentation of the Upkie URDF description.
 
-* [[Model conventions]]
 * [[Anchor frames]]
 * [[IMU frame]]
